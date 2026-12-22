@@ -14,11 +14,11 @@
 
 ### بشتغل بـ
 
-TypeScript · JavaScript · React · HTML / CSS
+لغات وأدوات: TypeScript · JavaScript · React · HTML / CSS
 
 ### تواصل معي
 
-[atherapp.site](https://atherapp.site) · [Instagram](https://www.instagram.com/hamadav1)
+الموقع: [atherapp.site](https://atherapp.site) · إنستغرام: [hamadav1](https://www.instagram.com/hamadav1)
 
 </div>
 
