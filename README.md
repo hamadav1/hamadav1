@@ -1,4 +1,4 @@
-# Hi, I'm Ahmed Alkhanafsa 👋
+# Hi, I'm Ahmad Hasan Khanafseh 👋
 
 I'm a software developer and student. I'm building **Ather**, my graduation project, along with interactive learning tools for Arabic-speaking students.
 
